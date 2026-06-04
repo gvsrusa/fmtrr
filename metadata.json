@@ -1,0 +1,6 @@
+{
+  "name": "Fmttr - Markdown to Everywhere",
+  "description": "The high-converting landing page and interactive demo for Fmttr, the Markdown-to-everywhere tool for daily creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
